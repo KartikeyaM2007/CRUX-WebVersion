@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime CSV outputs
+data/*.csv
+data/verification/
+
+# Keep intentional sample CSVs
+!data/samples/*.csv
+
+# Local logs/config
+*.log
+*.pid
+.env
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
