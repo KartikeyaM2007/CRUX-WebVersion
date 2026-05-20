@@ -1,5 +1,5 @@
 # Crux Web
-
+# Process + Clean + Repair + Generate-Data
 Local-first FastAPI web app for cleaning, repairing, and generating financial CSV datasets.
 
 ![Crux generation chatbot](docs/assets/crux-generation-chatbot.png)
